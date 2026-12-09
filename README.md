@@ -4,7 +4,7 @@ A virtual keyboard created using OpenCV and MediaPipe to track hand-gestures and
 Installation
 
 Clone the repository:
-git clone [YOUR_REPOSITORY_URL](https://github.com/mohsin2903/gesture-controlled-virtual-keyboard)
+git clone [gesture-controlled-virtual-keyboard](https://github.com/mohsin2903/gesture-controlled-virtual-keyboard)
 
 Create a virtual environment:
 python -m venv .venv
